@@ -303,6 +303,7 @@ a.doc:hover .doc-ic{background:var(--sig);color:var(--bg)}
 .vid-label{font-size:.85rem;font-weight:600;margin-bottom:10px}
 .vid{position:relative;aspect-ratio:16/9;border-radius:var(--rad-sm);overflow:hidden}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
 .vid-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 .vid-ph .play{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
 .vid-ph svg{width:18px;height:18px;fill:var(--ink-2);margin-left:3px}
@@ -840,7 +841,7 @@ footer{padding:64px 0 48px;border-top:1px solid var(--line)}
     <div class="sec-hd rv">
       <span class="label"><span class="n">06</span>Video Deliverables</span>
       <h2 class="h2">Demonstrations &amp; presentations</h2>
-      <p class="body">Videos are uploaded to YouTube and embedded here as they are completed. Links will be active once each deliverable is submitted.</p>
+      <p class="body">Videos are embedded here as they are completed. Each one goes live once its deliverable is submitted.</p>
     </div>
 
     <div class="phase">
@@ -849,8 +850,10 @@ footer{padding:64px 0 48px;border-top:1px solid var(--line)}
         <div class="rv">
           <div class="vid-label">Mini Demo Video</div>
           <div class="vid glass">
-            <!-- Replace with: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-            <div class="vid-ph"><div class="play"><svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20"/></svg></div><p>Mini Demo Video — Coming SD1 Week 16</p></div>
+            <video controls playsinline preload="metadata" aria-label="NG PULSE Mini Demo Video">
+              <source src="NG_PULSE_MiniDemo.mp4#t=0.1" type="video/mp4">
+              <a href="NG_PULSE_MiniDemo.mp4">Download the Mini Demo Video (MP4)</a>
+            </video>
           </div>
         </div>
       </div>
